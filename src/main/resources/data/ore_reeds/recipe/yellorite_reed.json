@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "RXR",
+    "RSR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:sugar_cane"
+    },
+    "S": {
+      "item": "minecraft:stone"
+    },
+    "X": {
+      "item": "bigreactors:yellorium_ingot"
+    }
+  },
+  "result": {
+    "id": "ore_reeds:yellorite_reed"
+  }
+}

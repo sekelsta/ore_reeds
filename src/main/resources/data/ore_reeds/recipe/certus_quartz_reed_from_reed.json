@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ore_reeds:certus_quartz_reed"
+    }
+  },
+  "result": {
+    "id": "ae2:certus_quartz_crystal"
+  }
+}

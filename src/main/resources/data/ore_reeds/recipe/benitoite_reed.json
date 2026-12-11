@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RSR",
+    "RXR",
+    "RSR"
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:sugar_cane"
+    },
+    "S": {
+      "item": "minecraft:netherrack"
+    },
+    "X": {
+      "item": "bigreactors:benitoite_crystal"
+    }
+  },
+  "result": {
+    "id": "ore_reeds:benitoite_reed"
+  }
+}

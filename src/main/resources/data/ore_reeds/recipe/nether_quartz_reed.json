@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "|#|",
+    "|%|",
+    "|#|"
+  ],
+  "key": {
+    "|": {
+      "item": "minecraft:sugar_cane"
+    },
+    "#": {
+      "item": "minecraft:netherrack"
+    },
+    "%": {
+      "item": "minecraft:quartz_block",
+      "data": 0
+    }
+  },
+  "result": {
+    "id": "ore_reeds:nether_quartz_reed"
+  }
+}

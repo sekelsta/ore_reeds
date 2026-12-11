@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ore_reeds:deepslate_redstone_reed"
+    }
+  },
+  "result": {
+    "id": "minecraft:redstone"
+  }
+}

@@ -1,6 +1,7 @@
 {
     "parent": "block/tinted_cross",
+    "render_type": "minecraft:cutout_mipped",
     "textures": {
-        "cross": "ore_reeds:blocks/ender_pearl_reed"
+        "cross": "ore_reeds:block/ender_pearl_reed"
     }
 }

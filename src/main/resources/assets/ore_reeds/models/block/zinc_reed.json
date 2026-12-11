@@ -1,0 +1,7 @@
+{
+    "parent": "block/tinted_cross",
+    "render_type": "minecraft:cutout_mipped",
+    "textures": {
+        "cross": "ore_reeds:block/zinc_reed"
+    }
+}

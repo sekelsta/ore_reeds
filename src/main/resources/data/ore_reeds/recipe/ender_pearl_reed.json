@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "|#|",
+    "|#|",
+    "|#|"
+  ],
+  "key": {
+    "|": {
+      "item": "minecraft:sugar_cane"
+    },
+    "#": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "id": "ore_reeds:ender_pearl_reed"
+  }
+}

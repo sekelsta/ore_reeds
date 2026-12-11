@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ore_reeds:nether_quartz_reed"
+    }
+  },
+  "result": {
+    "id": "minecraft:quartz"
+  }
+}

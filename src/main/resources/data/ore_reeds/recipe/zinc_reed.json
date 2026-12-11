@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "|#|",
+        "|%|",
+        "|#|"
+    ],
+    "key": {
+        "|": {
+            "item": "minecraft:sugar_cane"
+        },
+        "#": {
+            "item": "minecraft:stone"
+        },
+        "%": {
+            "item": "create:raw_zinc"
+        }
+    },
+    "result": {
+        "id": "ore_reeds:zinc_reed"
+    }
+}

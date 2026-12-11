@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "ore_reeds:deepslate_zinc_reed"
+    }
+  },
+  "result": {
+    "id": "create:raw_zinc"
+  }
+}

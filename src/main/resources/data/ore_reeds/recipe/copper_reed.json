@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "|#|",
+        "|%|",
+        "|#|"
+    ],
+    "key": {
+        "|": {
+            "item": "minecraft:sugar_cane"
+        },
+        "#": {
+            "item": "minecraft:stone"
+        },
+        "%": {
+            "item": "minecraft:copper_block"
+        }
+    },
+    "result": {
+        "id": "ore_reeds:copper_reed"
+    }
+}

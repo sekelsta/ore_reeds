@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": {
+      "item": "ore_reeds:clay_reed"
+    }
+  },
+  "result": {
+    "id": "minecraft:clay_ball"
+  }
+}
